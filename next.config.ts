@@ -1,7 +1,6 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   experimental: {
     agentFeedback: true,
   },
@@ -9,7 +8,7 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   turbopack: {
     rules: {
-      "*.css": {
+      "app/globals.scss": {
         loaders: ["@tailwindcss/turbopack"],
         as: "*.css",
       },
@@ -18,3 +17,4 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
