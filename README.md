@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mustache Trip
 
-## Getting Started
+O **Mustache Trip** é uma aplicação web em desenvolvimento para descobrir e compartilhar lugares especiais. A proposta é que as pessoas publiquem lugares — como cafés, parques e restaurantes — com detalhes e observações, e que outros usuários possam explorar essas descobertas.
 
-First, run the development server:
+## Status
+
+🚧 **Em desenvolvimento.** A interface e as funcionalidades estão sendo construídas por etapas.
+
+## Tecnologias
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Sass (SCSS)
+
+**Planejado para próximas etapas:** Firebase para autenticação e publicações; Google Places para busca de locais e fotos.
+
+## Executar localmente
+
+Requer Node.js e npm instalados.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Funcionalidades planejadas
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Apresentar e explorar lugares
+- Publicar lugares com descrição e localização
+- Exibir atualizações dos usuários em uma timeline
+- Buscar locais e fotos por meio do Google Places
+- Adaptar a experiência para dispositivos móveis
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Projeto criado para praticar desenvolvimento web e evoluir uma aplicação Next.js por etapas.
