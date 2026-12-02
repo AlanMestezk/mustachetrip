@@ -1,5 +1,6 @@
 import SiteHeader from "@/components/layout/SiteHeader/SiteHeader";
 import HeroSection from "@/components/home/HeroSection/HeroSection";
+import CategoryList from "@/components/home/CategoryList/CategoryList";
 
 export default function Home() {
   return (
@@ -7,6 +8,7 @@ export default function Home() {
       <SiteHeader />
       <main>
         <HeroSection />
+        <CategoryList />
       </main>
     </>
   );
